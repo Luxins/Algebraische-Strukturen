@@ -1,0 +1,82 @@
+\section*{Analyse von or}
+\subsection*{Abgeschlossenheit}
+\begin{tabular}{rrrr}
+\toprule
+a & b & a or b & closed? \\
+\midrule
+1 & 1 & 1 & True \\
+1 & 0 & 1 & True \\
+0 & 1 & 1 & True \\
+0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Assoziativität}
+\begin{tabular}{rrrrrr}
+\toprule
+a & b & c & (a or b) or c & a or (b or c) & assoziativ? \\
+\midrule
+1 & 1 & 1 & 1 & 1 & True \\
+1 & 1 & 0 & 1 & 1 & True \\
+1 & 0 & 1 & 1 & 1 & True \\
+1 & 0 & 0 & 1 & 1 & True \\
+0 & 1 & 1 & 1 & 1 & True \\
+0 & 1 & 0 & 1 & 1 & True \\
+0 & 0 & 1 & 1 & 1 & True \\
+0 & 0 & 0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Kommutativität}
+\begin{tabular}{rrrrr}
+\toprule
+a & b & a or b & b or a & kommutativ? \\
+\midrule
+1 & 1 & 1 & 1 & True \\
+1 & 0 & 1 & 1 & True \\
+0 & 1 & 1 & 1 & True \\
+0 & 0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Neutrales}
+\begin{tabular}{rrrr}
+\toprule
+e & a & e or a = a? & a or e = a? \\
+\midrule
+1 & 1 & True & True \\
+1 & 0 & False & False \\
+0 & 1 & True & True \\
+0 & 0 & True & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Inverse}
+\begin{tabular}{rrrr}
+\toprule
+e & a & e or a = id & a or e = id \\
+\midrule
+1 & 1 & False & False \\
+1 & 0 & False & False \\
+0 & 1 & False & False \\
+0 & 0 & True & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Ergebnis}
+\begin{tabular}{ll}
+\toprule
+Eigenschaft & Wert \\
+\midrule
+ABGESCHLOSSENHEIT & True \\
+ASSOZIATIVITÄT & True \\
+KOMMUTATIVITÄT & True \\
+NEUTRALES & 0 \\
+INVERSE & (False, {np.int64(0): np.int64(0)}) \\
+\bottomrule
+\end{tabular}

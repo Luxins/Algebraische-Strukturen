@@ -1,0 +1,82 @@
+\section*{Analyse von xor}
+\subsection*{Abgeschlossenheit}
+\begin{tabular}{rrrr}
+\toprule
+a & b & a xor b & closed? \\
+\midrule
+1 & 1 & 0 & True \\
+1 & 0 & 1 & True \\
+0 & 1 & 1 & True \\
+0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Assoziativität}
+\begin{tabular}{rrrrrr}
+\toprule
+a & b & c & (a xor b) xor c & a xor (b xor c) & assoziativ? \\
+\midrule
+1 & 1 & 1 & 1 & 1 & True \\
+1 & 1 & 0 & 0 & 0 & True \\
+1 & 0 & 1 & 0 & 0 & True \\
+1 & 0 & 0 & 1 & 1 & True \\
+0 & 1 & 1 & 0 & 0 & True \\
+0 & 1 & 0 & 1 & 1 & True \\
+0 & 0 & 1 & 1 & 1 & True \\
+0 & 0 & 0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Kommutativität}
+\begin{tabular}{rrrrr}
+\toprule
+a & b & a xor b & b xor a & kommutativ? \\
+\midrule
+1 & 1 & 0 & 0 & True \\
+1 & 0 & 1 & 1 & True \\
+0 & 1 & 1 & 1 & True \\
+0 & 0 & 0 & 0 & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Neutrales}
+\begin{tabular}{rrrr}
+\toprule
+e & a & e xor a = a? & a xor e = a? \\
+\midrule
+1 & 1 & False & False \\
+1 & 0 & False & False \\
+0 & 1 & True & True \\
+0 & 0 & True & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Inverse}
+\begin{tabular}{rrrr}
+\toprule
+e & a & e xor a = id & a xor e = id \\
+\midrule
+1 & 1 & True & True \\
+1 & 0 & False & False \\
+0 & 1 & False & False \\
+0 & 0 & True & True \\
+\bottomrule
+\end{tabular}
+
+
+\subsection*{Ergebnis}
+\begin{tabular}{ll}
+\toprule
+Eigenschaft & Wert \\
+\midrule
+ABGESCHLOSSENHEIT & True \\
+ASSOZIATIVITÄT & True \\
+KOMMUTATIVITÄT & True \\
+NEUTRALES & 0 \\
+INVERSE & (True, {np.int64(1): np.int64(1), np.int64(0): np.int64(0)}) \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,47 @@
+# ---- Virtual Environments ----
+venv/
+.venv/
+env/
+.env/
+
+# ---- Python cache ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtualenv config ----
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---- Distribution / Build ----
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints
+
+# ---- Editor configs (optional) ----
+.vscode/
+*.code-workspace
+
+# ---- Mac / OS stuff ----
+.DS_Store
+
+# ---- LaTeX auxiliary files ----
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# ---- Word cache (falls du .docx generierst) ----
+~$*.docx
